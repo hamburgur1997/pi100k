@@ -31,16 +31,16 @@ Here is a list of all commands(almost all commands are also reliant on the next 
 
 ## Clarification
 ### Adding memory
-Memory cells automatically add themselves in when referenced. For example, if you begin a program with <pre>3.1 41592 ...</pre> the program will not have memory cell 5. It will not even have memory cells 1-4, as on initialization there is only memory cell 0. The command will create memory cells 1-5 and sets the current memory cell to 5.
+Memory cells automatically add themselves in when referenced. For example, if you begin a program with <code>3.1 41592 ...</code> the program will not have memory cell 5. It will not even have memory cells 1-4, as on initialization there is only memory cell 0. The command will create memory cells 1-5 and sets the current memory cell to 5.
 
 ### Accessing cell 0
-When accessing the first memory cell(cell 0), you need to create a section with 0 digits. To do this, simply press space twice to make the section. <pre>3.1  ...</pre>
+When accessing the first memory cell(cell 0), you need to create a section with 0 digits. To do this, simply press space twice to make the section. <code>3.1  ...</code>
 
 ### Receiving string input
-When you take a string input with the command <pre>3.141592 6 ...</pre> it replaces values stored in the selected cell and every cell until the end of the string with the ASCII values of each character in the string. If you used this command at the beginning of the script and the user inputs "Hello", the memory would store [72, 101, 108, 108, 111]. This overwrites already stored values. If the memory stored [69, 42, 100, -1], the selected cell is 2(the third cell), the string input command is called, and the user inputs "Hello", the memory would then store [69, 42, 72, 101, 108, 108, 111].
+When you take a string input with the command <code>3.141592 6 ...</code> it replaces values stored in the selected cell and every cell until the end of the string with the ASCII values of each character in the string. If you used this command at the beginning of the script and the user inputs "Hello", the memory would store [72, 101, 108, 108, 111]. This overwrites already stored values. If the memory stored [69, 42, 100, -1], the selected cell is 2(the third cell), the string input command is called, and the user inputs "Hello", the memory would then store [69, 42, 72, 101, 108, 108, 111].
 
 ### Command jumping
-When jumping to another command with the command <pre>3.14159265 35 ...</pre> it jumps to a section. This example would jump to the  THIS CAN VERY EASILY CAUSE BREAKING IF AN ODD NUMBER IS JUMPED TO, as it jumps to section, not command. You could very easily accidentally jump to an argument of a command, for example if you assign 6 to the selected cell with <pre>3.1 415926 ...</pre> and you accidentally jump to section 1 with <pre>3.14159265 3 ...</pre> instead of section 0 with <pre>3.14159265  ...</pre> the program will next run <pre>415926 ...</pre> or the beginning of the output character command. BE VERY CAREFUL!!
+When jumping to another command with the command <code>3.14159265 35 ...</code> it jumps to a section. This example would jump to the  THIS CAN VERY EASILY CAUSE BREAKING IF AN ODD NUMBER IS JUMPED TO, as it jumps to section, not command. You could very easily accidentally jump to an argument of a command, for example if you assign 6 to the selected cell with <code>3.1 415926 ...</code> and you accidentally jump to section 1 with <code>3.14159265 3 ...</code> instead of section 0 with <code>3.14159265  ...</code> the program will next run <code>415926 ...</code> or the beginning of the output character command. BE VERY CAREFUL!!
 
 ## Example programs
 ### Cat
