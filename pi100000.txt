@@ -1,0 +1,23 @@
+pi100000
+
+1 - change selected cell
+2 - assign selected cell
+3 - set selected cell to value saved
+4, 0 - add selected and next cell
+4, 1 - subtracts selected by next cell
+4, 2 - multiplies selected by next cell
+4, 3 - divides selected by next cell
+4, 4 - modulos selected by next cell
+5 - copies selected cell
+6, 0 - outputs selected value as literal
+6, 1 - outputs ASCII character corresponding to value
+7, 0 - takes input as literal
+7, 1 - takes input and stores corresponding ASCII integers
+8, 0 - skip next if != 0
+8, 1 - skip next if == 0
+8, 2 - skip next if > 0
+8, 3 - skip next if < 0
+9 - goto
+
+CAT
+3.1 41 5 9 26 5 3 58 9793238 4 626433 8 3  2795  028 84197169 3 993751058 2097494459
