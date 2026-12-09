@@ -6,5 +6,5 @@ Each "section" is separated by spaces, and the command changes based on the amou
 Here is a list of all commands(almost all commands are also reliant on the next section)
 
 |Section 1|Section 2|Command|
------------------------------
+|---|---|---|
 |1|Target|Change selected cell|
