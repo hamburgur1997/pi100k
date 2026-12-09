@@ -4,6 +4,8 @@ Baby's First Esoteric Language
 The (probably) first programming language that is made purely with digits of pi.
 Memory in this language is stored in memory cells that default to 0. These cells can only store integers or floats.
 
+For a wikipedia-esque display of the following information, visit https://esolangs.org/wiki/Pi100k
+
 ## Commands
 Each "section" is separated by spaces, and the command changes based on the amount of digits in the section.
 Here is a list of all commands(almost all commands are also reliant on the next section)
